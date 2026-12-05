@@ -1,0 +1,55 @@
+{
+ "window": {
+  "first_change": "2025-01-29T11:59:10-06:00",
+  "last_change": "2026-12-04T22:21:38Z"
+ },
+ "rows": 2653,
+ "added": 566,
+ "ransomware_flips_to_known": {
+  "total": 115,
+  "by_year": {
+   "2025": 59,
+   "2026": 56
+  },
+  "days_after_listing": {
+   "median": 360,
+   "p90": 1601,
+   "max": 1772
+  }
+ },
+ "removed": [
+  {
+   "cveID": "CVE-2025-4664",
+   "vendorProject": "Google",
+   "product": "Chromium",
+   "removed_at": "2025-06-09T11:15:21-05:00",
+   "source_commit": "2790dea9cde93733ab874c6d74b6cadab36fe8aa"
+  },
+  {
+   "cveID": "CVE-2025-6264",
+   "vendorProject": "Rapid7",
+   "product": "Velociraptor",
+   "removed_at": "2025-10-22T18:09:14Z",
+   "source_commit": "29fb5448cf80c582462c4906f0bbcfed80101f7f"
+  },
+  {
+   "cveID": "CVE-2026-1281",
+   "vendorProject": "Ivanti",
+   "product": "Endpoint Manager Mobile (EPMM)",
+   "removed_at": "2026-01-29T19:14:48Z",
+   "source_commit": "dbb1fb417505c8c13c63ba5a46be8c27027e1af0"
+  },
+  {
+   "cveID": "CVE-2026-69836",
+   "vendorProject": "Microsoft",
+   "product": "Entra ID ",
+   "removed_at": "2026-08-21T18:42:39Z",
+   "source_commit": "e7ad2b019b39b438c2a906fb86c7a7208e680d3f"
+  }
+ ],
+ "due_date_changes": {
+  "total": 23,
+  "moved_earlier": 6
+ },
+ "other_silent_edits": 276
+}
