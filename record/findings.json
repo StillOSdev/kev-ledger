@@ -1,18 +1,18 @@
 {
  "window": {
   "first_change": "2025-01-29T11:59:10-06:00",
-  "last_change": "2026-12-08T04:00:43Z"
+  "last_change": "2026-12-09T02:17:41Z"
  },
- "rows": 2654,
+ "rows": 2655,
  "added": 567,
  "ransomware_flips_to_known": {
-  "total": 115,
+  "total": 116,
   "by_year": {
    "2025": 59,
-   "2026": 56
+   "2026": 57
   },
   "days_after_listing": {
-   "median": 360,
+   "median": 346,
    "p90": 1601,
    "max": 1772
   }
