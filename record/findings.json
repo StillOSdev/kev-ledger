@@ -1,10 +1,10 @@
 {
  "window": {
   "first_change": "2025-01-29T11:59:10-06:00",
-  "last_change": "2026-12-17T22:40:50Z"
+  "last_change": "2026-12-18T23:23:24Z"
  },
- "rows": 2697,
- "added": 605,
+ "rows": 2709,
+ "added": 615,
  "ransomware_flips_to_known": {
   "total": 119,
   "by_year": {
@@ -45,6 +45,20 @@
    "product": "Entra ID ",
    "removed_at": "2026-08-21T18:42:39Z",
    "source_commit": "e7ad2b019b39b438c2a906fb86c7a7208e680d3f"
+  },
+  {
+   "cveID": "CVE-2026-80325",
+   "vendorProject": "Ping Identity",
+   "product": "PingIDM",
+   "removed_at": "2026-12-18T23:23:24Z",
+   "source_commit": "b1ef00331a9d0310564b42d15796615e02b73a28"
+  },
+  {
+   "cveID": "CVE-2026-80326",
+   "vendorProject": "Ping Identity",
+   "product": "PingIDM",
+   "removed_at": "2026-12-18T23:23:24Z",
+   "source_commit": "b1ef00331a9d0310564b42d15796615e02b73a28"
   }
  ],
  "due_date_changes": {
